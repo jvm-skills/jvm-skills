@@ -1,0 +1,35 @@
+name: Effective Modern Java (version-calibrated, Java 17/21/25)
+description: >-
+  Version-calibrated Java coding skill: reads the project's maven.compiler.release / Gradle
+  toolchain and gates every feature by the release where it became final (records, sealed types,
+  pattern switch, record patterns, `_`, stream gatherers, scoped values, flexible constructor bodies),
+  flags preview-only and withdrawn APIs (StructuredTaskScope, string templates), and gives each of the
+  90 Effective Java 3rd-edition items an Applies / Refined / Superseded status, with worked BAD/GOOD
+  examples for the items modern Java changes most. Verifies output with `javac --release N`.
+  Ships with seven benchmark evals, five of them blind-graded.
+repo: adityamparikh/effective-modern-java
+skill_path: "SKILL.md"
+category: language
+tools:
+  - claude
+languages:
+  - java
+trust: community
+author: Aditya Parikh
+version: "1.1.0"
+last_updated: "2026-11-30"
+scope: comprehensive
+tech:
+  - java-17
+  - java-21
+  - java-25
+tags:
+  - java
+  - effective-java
+  - best-practices
+  - records
+  - sealed-types
+  - pattern-matching
+  - virtual-threads
+  - code-review
+  - modernization
